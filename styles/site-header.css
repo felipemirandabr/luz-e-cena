@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+.site-header {
+    margin: 0 auto;
+    max-width: var(--max-width-block);
+}
+
+.site-header__nav-list {
+    display: flex;
+    gap: var(--gap-xl);
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    padding: var(--padding-s) 0;
+    flex-wrap: wrap;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.site-header__nav-link {
+    text-decoration: none;
+    font-family: var(--fonte-texto);
+    font-size: var(--font-size-m);
+    color: var(--cor-texto);
+    font-weight: 400;
+}
+
+.site-header__search {
+    flex: 2;
+}
+
+.site-header__search-input {
+    width: 100%;
+    background-color: var(--cor-de-fundo-input);
+    border: none;
+    border-radius: 0.5rem;
+    padding: var(--padding-s);
+    background-image: url(../assets/location_on.svg);
+    background-repeat: no-repeat;
+    background-position: 95% center;
+    font-family: var(--fonte-texto);
+    font-size: var(--font-size-s);
+    color: var(--cor-texto);
+}
+
+.site-header__item-container {
+    display: flex;
+    gap: var(--gap-l);
+}
+
+@media screen and (max-width: 1280px) {
+    .site-header {
+        padding: 0 var(--padding-xxl);
+    }
+
+    .site-header__nav-list {
+        row-gap: var(--gap-l);
+        gap: var(--gap-s);
+    }
+
+    .site-header__search {
+        flex: 1 1 100%;
+        order: 1;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 940px) {
+    .site-header {
+        padding: 0 var(--padding-m);
+    }
+
+    .site-header__nav-list {
+        gap: var(--gap-l);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .site-header {
+        padding: 0 var(--padding-m);
+    }
+
+    .site-header__nav-link {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .menu-toggle__icon {
+        background-color: transparent;
+        border: none;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .site-header {
+        padding: 0 var(--padding-s);
+    }
+}
